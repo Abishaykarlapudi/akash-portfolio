@@ -9,45 +9,45 @@ import './style.css';
 const skillCategories = [
   {
     num: '01',
-    category: 'Programming Languages',
-    description: 'Java (core), SQL',
-    tags: ['Java (Core)', 'SQL'],
+    category: 'Programming',
+    description: 'Python',
+    tags: ['Python'],
     percent: '90%'
   },
   {
     num: '02',
-    category: 'Web Technologies',
-    description: 'HTML, CSS, JavaScript, React.js',
-    tags: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Node.js', 'Express.js'],
+    category: 'AI / ML',
+    description: 'Machine Learning, Deep Learning fundamentals, Generative AI concepts, Prompt Engineering',
+    tags: ['Machine Learning', 'Deep Learning', 'Generative AI', 'Prompt Engineering'],
     percent: '88%'
   },
   {
     num: '03',
-    category: 'Cloud Infrastructure',
-    description: 'AWS (EC2, S3, DynamoDB, CloudFront, CloudFormation)',
-    tags: ['AWS EC2', 'AWS S3', 'DynamoDB', 'CloudFront', 'CloudFormation'],
-    percent: '82%'
+    category: 'LLMs & Chatbots',
+    description: 'OpenAI API, Dialogflow, Conversational AI',
+    tags: ['OpenAI API', 'Dialogflow', 'Conversational AI'],
+    percent: '90%'
   },
   {
     num: '04',
-    category: 'Tools & Platforms',
-    description: 'GitHub, VS Code, Postman, Render, Netlify',
-    tags: ['GitHub', 'VS Code', 'Postman', 'Render', 'Netlify'],
-    percent: '86%'
+    category: 'Development & APIs',
+    description: 'Flask, REST API integration, Google Cloud APIs',
+    tags: ['Flask', 'REST APIs', 'Google Cloud APIs'],
+    percent: '85%'
   },
   {
     num: '05',
-    category: 'Soft Skills',
-    description: 'Communication, Teamwork, Leadership, Problem-solving',
-    tags: ['Leadership', 'Problem-solving', 'Teamwork', 'Communication'],
-    percent: '92%'
+    category: 'Tools',
+    description: 'Git, TensorFlow',
+    tags: ['Git', 'TensorFlow'],
+    percent: '84%'
   }
 ];
 
 const socialLinks = [
   { icon: 'in', label: 'LinkedIn', href: 'https://www.linkedin.com/' },
-  { icon: 'GH', label: 'GitHub', href: 'https://github.com/Abishaykarlapudi' },
-  { icon: '✉', label: 'Email', href: 'mailto:kabishay1@gmail.com' }
+  { icon: '✉', label: 'Email', href: 'mailto:saiakashgembali@gmail.com' },
+  { icon: '☎', label: 'Phone', href: 'tel:+917013690898' }
 ];
 
 const navItems = [
@@ -170,8 +170,8 @@ function App() {
         <>
           {/* Navigation Header */}
           <header className="nav">
-            <a className="brand" href="#home" aria-label="Abishay Karlapudi home">
-              <img src="/ak-logo.svg" alt="AK Abishay Karlapudi logo" />
+            <a className="brand" href="#home" aria-label="Sai Akash Gembali home">
+              <img src="/sag-logo.svg" alt="SAG Sai Akash Gembali logo" />
             </a>
             <nav aria-label="Primary navigation">
               {navItems.map((item) => (
@@ -207,12 +207,13 @@ function App() {
               >
                 <p className="eyebrow hero-eyebrow">Hello, I’m</p>
                 <h1>
-                  Abishay <span>Karlapudi</span>
+                  Sai Akash <span>Gembali</span>
                 </h1>
-                <h2>Full Stack Developer</h2>
+                <h2>AI / Machine Learning Engineer</h2>
                 <p className="lead">
-                  Passionate Full Stack Developer with expertise in MERN stack, Java, and AWS Cloud. Dedicated to
-                  building impactful, scalable web applications and high-performance software systems.
+                  AIML graduate with hands-on project experience in Python, Flask, chatbot development, LLM API
+                  integration and prompt engineering. Built an AI mental-health assistant concept and a mining-safety
+                  chatbot shortlisted at Smart India Hackathon 2023.
                 </p>
                 <div className="actions">
                   <a className="btn primary" href="#projects">
@@ -248,7 +249,7 @@ function App() {
                 trigger="mount"
                 delay={0.22}
                 className="hero-visual"
-                aria-label="Abishay Karlapudi portrait"
+                aria-label="Sai Akash Gembali portrait"
               >
                 <div className="halftone-frame" style={{ width: '100%', height: '600px', position: 'relative' }}>
                   <HalftoneReveal
@@ -257,9 +258,9 @@ function App() {
                     shape="dot"
                     cellSize={6}
                     angle={45}
-                    inkColor="#f4f1ea"
-                    paperColor="#041525"
-                    revealRadius={160}
+                    inkColor="#fdf2f8"
+                    paperColor="#120514"
+                    revealRadius={75}
                     dotScale={1}
                     contrast={1.1}
                     brightness={0}
@@ -267,7 +268,7 @@ function App() {
                     roughness={0}
                     misregistration={0}
                     fit="contain"
-                    accentColor="#ff4f2a"
+                    accentColor="#ff2ea6"
                     softness={0.6}
                     linger={1.2}
                     reverse={false}
@@ -298,28 +299,28 @@ function App() {
                 <span className="feature-icon" aria-hidden="true">💼</span>
                 <div>
                   <b>Experience</b>
-                  <small>MERN Stack Intern<br />at Stickbook</small>
+                  <small>Python Full Stack &<br />Web Design Internships</small>
                 </div>
               </a>
               <a href="#projects">
                 <span className="feature-icon" aria-hidden="true">&lt;/&gt;</span>
                 <div>
                   <b>Projects</b>
-                  <small>Doc-Time & Banking<br />System applications</small>
+                  <small>SoulConnect, SIH 2023<br />Chatbot & Fruit Detection</small>
                 </div>
               </a>
               <a href="#skills">
                 <span className="feature-icon" aria-hidden="true">⚙</span>
                 <div>
                   <b>Skills</b>
-                  <small>Java, MERN Stack<br />& AWS Cloud</small>
+                  <small>Python, OpenAI API,<br />Flask & TensorFlow</small>
                 </div>
               </a>
               <a href="#leadership">
                 <span className="feature-icon" aria-hidden="true">♟</span>
                 <div>
                   <b>Leadership</b>
-                  <small>Senior Body Member<br />ACE & Hackathon Lead</small>
+                  <small>TEDxSRKR, EOC Vice Chair,<br />Prajwalan 2K25 & ACE</small>
                 </div>
               </a>
             </AnimatedContent>
@@ -336,23 +337,25 @@ function App() {
                 threshold={0.1}
               >
                 <p className="eyebrow center">01 / ABOUT ME</p>
-                <h2 className="center-heading">Career Objective & Background</h2>
+                <h2 className="center-heading">Professional Summary & Background</h2>
                 <p className="about-intro">
-                  To obtain a challenging position as a Full Stack Developer where I can apply my MERN stack expertise,
-                  Java skills, and cloud knowledge to contribute to impactful, scalable web applications.
+                  AIML graduate with hands-on project experience in Python, Flask, chatbot development, LLM API
+                  integration and prompt engineering. Built an AI mental-health assistant concept and a mining-safety
+                  chatbot shortlisted at Smart India Hackathon 2023. Pursuing an MBA in Marketing Management to
+                  complement technical skills with business understanding.
                 </p>
                 <div className="about-grid">
                   <div>
-                    <b>7.5</b>
-                    <span>GPA / 10 (SRKREC)</span>
+                    <b>8.2</b>
+                    <span>B.Tech CGPA (SRKR AIML)</span>
                   </div>
                   <div>
-                    <b>50+</b>
-                    <span>Teams Led in Hackathon</span>
+                    <b>SIH &apos;23</b>
+                    <span>Mining Chatbot Shortlisted</span>
                   </div>
                   <div>
                     <b>200+</b>
-                    <span>Students Mentored</span>
+                    <span>Students Coordinated (Prajwalan 2K25)</span>
                   </div>
                 </div>
               </AnimatedContent>
@@ -370,31 +373,46 @@ function App() {
                 threshold={0.1}
               >
                 <p className="eyebrow">02 / EXPERIENCE</p>
-                <h2>Professional experience</h2>
+                <h2>Internship experience</h2>
                 <div className="experience-container">
                   <article className="experience-card featured">
                     <div className="project-top">
                       <span className="badge-highlight">INTERNSHIP</span>
-                      <span>MAY 2026 — JUN 2026</span>
+                      <span>6 MONTHS · VISAKHAPATNAM</span>
                     </div>
                     <div className="exp-header">
-                      <h3>MERN Stack Development Intern</h3>
-                      <h4 className="company-title">Stickbook</h4>
+                      <h3>Python Full Stack Intern</h3>
+                      <h4 className="company-title">HMI Engineering Solutions</h4>
                     </div>
                     <ul className="exp-points">
-                      <li>Completed a one-month internship focused on MERN Stack Full-Stack Development.</li>
-                      <li>Learned the fundamentals of MongoDB, Express.js, React.js, and Node.js.</li>
-                      <li>Gained knowledge of frontend development using React.js and backend development using Node.js and Express.js.</li>
-                      <li>Learned how to connect web applications with MongoDB for data storage and retrieval.</li>
-                      <li>Improved understanding of full-stack application development and client-server communication.</li>
+                      <li>Worked on Python/Flask web features, API integration, interface updates and debugging.</li>
                     </ul>
                     <div className="tags">
-                      <span>MongoDB</span>
-                      <span>Express.js</span>
-                      <span>React.js</span>
-                      <span>Node.js</span>
-                      <span>REST APIs</span>
-                      <span>Full Stack</span>
+                      <span>Python</span>
+                      <span>Flask</span>
+                      <span>API Integration</span>
+                      <span>Web Features</span>
+                      <span>Debugging</span>
+                    </div>
+                  </article>
+
+                  <article className="experience-card">
+                    <div className="project-top">
+                      <span className="badge-highlight">INTERNSHIP</span>
+                      <span>6 MONTHS</span>
+                    </div>
+                    <div className="exp-header">
+                      <h3>Graphic Designer & Website Manager Intern</h3>
+                      <h4 className="company-title">BS Sarees</h4>
+                    </div>
+                    <ul className="exp-points">
+                      <li>Supported website updates, web design and digital visual content.</li>
+                    </ul>
+                    <div className="tags">
+                      <span>Web Design</span>
+                      <span>Website Management</span>
+                      <span>Graphic Design</span>
+                      <span>Digital Content</span>
                     </div>
                   </article>
                 </div>
@@ -425,69 +443,71 @@ function App() {
                 threshold={0.1}
                 className="projects"
               >
-                {/* Project 1: Doc-Time */}
+                {/* Project 1: SoulConnect */}
                 <article className="project featured">
                   <div className="project-top">
-                    <span className="badge-highlight">JAVA & SPRING BOOT</span>
-                    <a
-                      href="https://github.com/Abishaykarlapudi"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="project-github-link"
-                    >
-                      GitHub ↗
-                    </a>
+                    <span className="badge-highlight">LLM & PROMPT ENGINEERING</span>
+                    <span className="project-meta-tag">CONVERSATIONAL AI</span>
                   </div>
-                  <h3>Hospital Appointment Management System — ”Doc-Time”</h3>
+                  <h3>SoulConnect — AI Mental Health Assistant</h3>
                   <p className="project-tech-line">
-                    <strong>Technologies:</strong> Java, Spring Boot, Spring Data JPA, MySQL, REST APIs
+                    <strong>Technologies:</strong> Python, Flask, OpenAI API, Prompt Engineering
                   </p>
                   <ul className="project-points">
-                    <li>Designed a hospital appointment management application for patients, doctors, and hospital administrators.</li>
-                    <li>Developed backend components for managing appointments and retrieving appointment records.</li>
-                    <li>Used entity classes, repositories, services, and REST controllers to organize application functionality.</li>
-                    <li>Worked on relational database mapping and appointment management operations.</li>
+                    <li>
+                      Built an LLM-powered chatbot concept for context-aware supportive conversations using prompt
+                      design and response handling.
+                    </li>
                   </ul>
                   <div className="tags">
-                    <span>Java</span>
-                    <span>Spring Boot</span>
-                    <span>Spring Data JPA</span>
-                    <span>MySQL</span>
-                    <span>REST APIs</span>
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>OpenAI API</span>
+                    <span>Prompt Engineering</span>
                   </div>
                 </article>
 
-                {/* Project 2: Banking System */}
-                <article className="project">
+                {/* Project 2: Coal Mining Safety Chatbot */}
+                <article className="project featured">
                   <div className="project-top">
-                    <span className="badge-highlight">CORE JAVA APPLICATION</span>
-                    <a
-                      href="https://github.com/Abishaykarlapudi"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="project-github-link"
-                    >
-                      GitHub ↗
-                    </a>
+                    <span className="badge-highlight">SIH 2023 SHORTLISTED</span>
+                    <span className="project-meta-tag">SMART INDIA HACKATHON</span>
                   </div>
-                  <h3>Banking System – Console-Based Application</h3>
+                  <h3>Coal Mining Safety Chatbot — SIH 2023</h3>
                   <p className="project-tech-line">
-                    <strong>Technologies:</strong> Core Java, OOP Concepts, Scanner Class, Switch Statements, Loops, Conditional Statements
+                    <strong>Technologies:</strong> Dialogflow, Flask, Google Cloud APIs
                   </p>
                   <ul className="project-points">
-                    <li>Developed a console-based banking application using Java to perform basic banking operations.</li>
-                    <li>Implemented account creation with customer details, including name, age, account type, and mobile number.</li>
-                    <li>Developed deposit and withdrawal functionalities with minimum transaction amount and balance validation.</li>
-                    <li>Implemented balance inquiry and optional balance display after transactions.</li>
-                    <li>Used switch statements, do-while loops, and separate methods to manage menu-driven operations.</li>
-                    <li>Applied conditional logic to handle invalid selections and insufficient balance scenarios.</li>
+                    <li>
+                      Created a chatbot concept for mining-safety guidance and safety-related queries; shortlisted at
+                      Smart India Hackathon 2023.
+                    </li>
                   </ul>
                   <div className="tags">
-                    <span>Core Java</span>
-                    <span>OOP Concepts</span>
-                    <span>Scanner Class</span>
-                    <span>Control Flow</span>
-                    <span>Data Validation</span>
+                    <span>Dialogflow</span>
+                    <span>Flask</span>
+                    <span>Google Cloud APIs</span>
+                    <span>Conversational AI</span>
+                  </div>
+                </article>
+
+                {/* Project 3: Fruit Disease Detection */}
+                <article className="project">
+                  <div className="project-top">
+                    <span className="badge-highlight">COMPUTER VISION / AI & ML</span>
+                    <span className="project-meta-tag">IMAGE CLASSIFICATION</span>
+                  </div>
+                  <h3>Fruit Disease Detection</h3>
+                  <p className="project-tech-line">
+                    <strong>Technologies:</strong> AI / ML
+                  </p>
+                  <ul className="project-points">
+                    <li>Worked on an image-based project concept to identify fruit diseases using AI/ML methods.</li>
+                  </ul>
+                  <div className="tags">
+                    <span>AI / ML</span>
+                    <span>Image Recognition</span>
+                    <span>Deep Learning</span>
                   </div>
                 </article>
               </AnimatedContent>
@@ -551,32 +571,75 @@ function App() {
                 <div className="education-container">
                   <article className="project featured">
                     <div className="project-top">
-                      <span className="badge-highlight">BACHELOR OF TECHNOLOGY</span>
-                      <span>OCT 2020 — MAY 2026</span>
+                      <span className="badge-highlight">MBA (ONLINE) · PURSUING</span>
+                      <span>2026 — PRESENT</span>
                     </div>
-                    <h3>Sagi Ramakrishnam Raju Engineering College, Bhimavaram</h3>
-                    <p className="degree-title">B.Tech. in Computer Science and Engineering</p>
+                    <h3>Andhra University</h3>
+                    <p className="degree-title">MBA, Marketing Management</p>
                     <div className="education-metrics">
                       <div className="metric-badge">
-                        <strong>GPA:</strong> 7.5 / 10
+                        <strong>Status:</strong> Pursuing
                       </div>
                       <div className="metric-badge">
-                        <strong>Specialization:</strong> Computer Science and Engineering
+                        <strong>Format:</strong> Online
                       </div>
                     </div>
                     <div className="tags">
-                      <span>Computer Science & Engineering</span>
-                      <span>Data Structures</span>
-                      <span>OOP</span>
-                      <span>DBMS</span>
-                      <span>Web Technologies</span>
+                      <span>Marketing Management</span>
+                      <span>Business Strategy</span>
+                      <span>Tech + Business</span>
+                    </div>
+                  </article>
+
+                  <article className="project featured">
+                    <div className="project-top">
+                      <span className="badge-highlight">BACHELOR OF TECHNOLOGY</span>
+                      <span>2026</span>
+                    </div>
+                    <h3>SRKR Engineering College</h3>
+                    <p className="degree-title">B.Tech, Artificial Intelligence & Machine Learning</p>
+                    <div className="education-metrics">
+                      <div className="metric-badge">
+                        <strong>CGPA:</strong> 8.2
+                      </div>
+                      <div className="metric-badge">
+                        <strong>Specialization:</strong> AI & ML
+                      </div>
+                    </div>
+                    <div className="tags">
+                      <span>Artificial Intelligence</span>
+                      <span>Machine Learning</span>
+                      <span>Deep Learning</span>
+                      <span>Generative AI</span>
+                    </div>
+                  </article>
+
+                  <article className="project">
+                    <div className="project-top">
+                      <span className="badge-highlight">DIPLOMA</span>
+                      <span>2023</span>
+                    </div>
+                    <h3>Government Polytechnic College, Srikakulam</h3>
+                    <p className="degree-title">Diploma, Computer Science Engineering</p>
+                    <div className="education-metrics">
+                      <div className="metric-badge">
+                        <strong>Score:</strong> 84%
+                      </div>
+                      <div className="metric-badge">
+                        <strong>Stream:</strong> Computer Science
+                      </div>
+                    </div>
+                    <div className="tags">
+                      <span>Computer Science</span>
+                      <span>Programming</span>
+                      <span>Software Foundations</span>
                     </div>
                   </article>
                 </div>
               </AnimatedContent>
             </section>
 
-            {/* 06 / Leadership & Activities */}
+            {/* 06 / Leadership & Event Experience */}
             <section id="leadership" className="section">
               <AnimatedContent
                 distance={100}
@@ -587,26 +650,77 @@ function App() {
                 stagger={0.08}
                 threshold={0.1}
               >
-                <p className="eyebrow">06 / LEADERSHIP & EXTRACURRICULAR</p>
+                <p className="eyebrow">06 / LEADERSHIP & EVENT EXPERIENCE</p>
                 <h2>Leadership & activities</h2>
                 <div className="cert-list">
-                  <div className="leadership-card">
+                  <div className="leadership-card featured">
                     <div className="leadership-header">
                       <div>
-                        <h3>Senior Body Member (SBM) – Association of Computer Engineers (ACE)</h3>
-                        <span className="org-sub">SRKREC · Aug 2025 — June 2026</span>
+                        <h3>TEDxSRKR Engineering College — Event Organizer</h3>
+                        <span className="org-sub">SRKR Engineering College · March 26</span>
                       </div>
                     </div>
                     <ul className="project-points" style={{ marginTop: '15px' }}>
-                      <li>Co-organized more than four technical events and coding workshops attended by over 200 students.</li>
-                      <li>Coordinated event logistics, technical arrangements, and speaker-related activities with a team of 24 members.</li>
-                      <li>Led the organizing team for the national-level hackathon “Pajwalen,” involving more than 50 teams.</li>
+                      <li>Supported planning, coordination and execution of the event held on March 26.</li>
                     </ul>
                     <div className="tags">
-                      <span>Event Leadership</span>
-                      <span>Team Coordination</span>
-                      <span>Hackathon Organizer</span>
-                      <span>Workshop Host</span>
+                      <span>Event Planning</span>
+                      <span>Coordination</span>
+                      <span>Execution</span>
+                    </div>
+                  </div>
+
+                  <div className="leadership-card featured">
+                    <div className="leadership-header">
+                      <div>
+                        <h3>Vice Chair — Event Organizing Club, SRKR</h3>
+                        <span className="org-sub">SRKR Engineering College</span>
+                      </div>
+                    </div>
+                    <ul className="project-points" style={{ marginTop: '15px' }}>
+                      <li>Supported event planning, volunteer coordination and on-ground execution.</li>
+                    </ul>
+                    <div className="tags">
+                      <span>Leadership</span>
+                      <span>Volunteer Coordination</span>
+                      <span>On-Ground Ops</span>
+                    </div>
+                  </div>
+
+                  <div className="leadership-card">
+                    <div className="leadership-header">
+                      <div>
+                        <h3>Coordinator & Treasurer — Prajwalan 2K25</h3>
+                        <span className="org-sub">National-Level Hackathon · 200+ Students</span>
+                      </div>
+                    </div>
+                    <ul className="project-points" style={{ marginTop: '15px' }}>
+                      <li>
+                        Supported national-level hackathon coordination and financial management; coordinated
+                        participation of 200+ students.
+                      </li>
+                    </ul>
+                    <div className="tags">
+                      <span>Hackathon Coordination</span>
+                      <span>Financial Management</span>
+                      <span>200+ Participants</span>
+                    </div>
+                  </div>
+
+                  <div className="leadership-card">
+                    <div className="leadership-header">
+                      <div>
+                        <h3>Senior Body Member — Association of Computer Engineers (ACE)</h3>
+                        <span className="org-sub">Student Technical Organization</span>
+                      </div>
+                    </div>
+                    <ul className="project-points" style={{ marginTop: '15px' }}>
+                      <li>Contributed to student technical activities and event coordination.</li>
+                    </ul>
+                    <div className="tags">
+                      <span>Technical Activities</span>
+                      <span>Student Community</span>
+                      <span>Event Coordination</span>
                     </div>
                   </div>
                 </div>
@@ -629,21 +743,18 @@ function App() {
                 <p className="eyebrow">07 / CONTACT</p>
                 <h2>Have a project or opportunity?</h2>
                 <p>
-                  I am open to full-time roles, internships, and opportunities where I can apply my MERN stack, Java,
-                  and cloud expertise to build impactful applications.
+                  I am open to AI/ML engineering roles, Python/Flask development, and opportunities where I can combine
+                  technical AI skills with business understanding.
                 </p>
                 <div className="contact-info">
                   <span>
-                    ✉ <a href="mailto:kabishay1@gmail.com">kabishay1@gmail.com</a>
+                    ✉ <a href="mailto:saiakashgembali@gmail.com">saiakashgembali@gmail.com</a>
                   </span>
                   <span>
-                    ☎ <a href="tel:+918309617699">+91 8309617699</a>
+                    ☎ <a href="tel:+917013690898">+91-7013690898</a>
                   </span>
                   <span>
-                    📍 6-133/3, Vidhyanagar, Guntur, Andhra Pradesh – 522007
-                  </span>
-                  <span>
-                    💻 <a href="https://github.com/Abishaykarlapudi" target="_blank" rel="noreferrer">github.com/Abishaykarlapudi</a>
+                    📍 Bhimavaram, Andhra Pradesh
                   </span>
                   <span>
                     🔗 <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn Profile</a>
@@ -701,7 +812,7 @@ function App() {
           </main>
 
           <footer>
-            <span>© 2026 Abishay Karlapudi · Full Stack Developer</span>
+            <span>© 2026 Sai Akash Gembali · AI / Machine Learning Engineer</span>
             <span>Built with React + Node.js/Express + MongoDB</span>
           </footer>
         </>

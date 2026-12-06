@@ -1,66 +1,67 @@
-# Abishay Karlapudi — Full Stack Developer Portfolio
+# Sai Akash Gembali — AI / Machine Learning Engineer Portfolio
 
-Personal developer portfolio for **Abishay Karlapudi**, showcasing professional experience, software projects, technical skills, and leadership activities based on resume qualifications.
+Personal developer portfolio for **Sai Akash Gembali**, showcasing AI/ML projects, Python/Flask internship experience, technical skills, academic credentials, and leadership activities based on resume qualifications.
 
-🌐 **Live URL**: [abishay-karlapudi-portfolio.onrender.com](https://abishay-karlapudi-portfolio.onrender.com)  
-📂 **GitHub**: [github.com/Abishaykarlapudi](https://github.com/Abishaykarlapudi)  
-📫 **Email**: [kabishay1@gmail.com](mailto:kabishay1@gmail.com) | 📞 **Phone**: +91 8309617699  
-📍 **Location**: 6-133/3, Vidhyanagar, Guntur, Andhra Pradesh – 522007
+📫 **Email**: [saiakashgembali@gmail.com](mailto:saiakashgembali@gmail.com) | 📞 **Phone**: +91-7013690898  
+📍 **Location**: Bhimavaram, Andhra Pradesh
 
 ---
 
-## 🚀 About & Career Objective
-To obtain a challenging position as a **Full Stack Developer** where I can apply my MERN stack expertise, Java skills, and cloud knowledge to contribute to impactful, scalable web applications.
+## 🚀 Professional Summary
+AIML graduate with hands-on project experience in Python, Flask, chatbot development, LLM API integration and prompt engineering. Built an AI mental-health assistant concept and a mining-safety chatbot shortlisted at Smart India Hackathon 2023. Pursuing an MBA in Marketing Management to complement technical skills with business understanding.
 
 ---
 
-## 🛠️ Technical Toolkit
+## 🛠️ Technical Skills
 
-- **Languages:** Java (Core), SQL
-- **Web Technologies:** HTML5, CSS3, JavaScript (ES6+), React.js, Node.js, Express.js
-- **Cloud Infrastructure:** AWS (EC2, S3, DynamoDB, CloudFront, CloudFormation)
-- **Developer Tools:** Git & GitHub, VS Code, Postman, Render, Netlify
-- **Soft Skills:** Communication, Teamwork, Leadership, Problem-solving
+- **Programming:** Python
+- **AI / ML:** Machine Learning, Deep Learning fundamentals, Generative AI concepts, Prompt Engineering
+- **LLMs & Chatbots:** OpenAI API, Dialogflow, Conversational AI
+- **Development & APIs:** Flask, REST API integration, Google Cloud APIs
+- **Tools:** Git, TensorFlow
 
 ---
 
-## 💼 Experience
+## 💼 Internship Experience
 
-### **MERN Stack Development Intern — Stickbook** *(May 2026 – Jun 2026)*
-- Completed an intensive one-month internship focused on MERN Stack Full-Stack Development.
-- Mastered fundamentals of MongoDB, Express.js, React.js, and Node.js.
-- Developed responsive client interfaces using React.js and RESTful backend APIs with Node.js and Express.js.
-- Integrated MongoDB databases for reliable data storage, retrieval, and client-server communication.
+### **Python Full Stack Intern — HMI Engineering Solutions** *(6 months · Visakhapatnam)*
+- Worked on Python/Flask web features, API integration, interface updates and debugging.
+
+### **Graphic Designer & Website Manager Intern — BS Sarees** *(6 months)*
+- Supported website updates, web design and digital visual content.
 
 ---
 
 ## 💻 Featured Projects
 
-### 1. **Hospital Appointment Management System — "Doc-Time"**
-- **Technologies:** Java, Spring Boot, Spring Data JPA, MySQL, REST APIs
-- **Overview:** Designed a comprehensive hospital appointment management system for patients, doctors, and hospital administrators.
-- **Key Contributions:**
-  - Developed backend REST services for scheduling appointments and querying medical records.
-  - Implemented domain entities, repository interfaces, business services, and controllers.
-  - Configured relational database mapping and transactional data persistence in MySQL.
+### 1. **SoulConnect — AI Mental Health Assistant**
+- **Technologies:** Python, Flask, OpenAI API, Prompt Engineering
+- Built an LLM-powered chatbot concept for context-aware supportive conversations using prompt design and response handling.
 
-### 2. **Banking System — Console-Based Application**
-- **Technologies:** Core Java, OOP Concepts, Scanner Class, Switch Statements, Loops, Conditional Statements
-- **Overview:** Console-based banking application simulating real-world banking operations.
-- **Key Contributions:**
-  - Implemented customer account creation with validation (name, age, account type, mobile number).
-  - Designed deposit, withdrawal, and balance inquiry workflows with minimum transaction checks.
-  - Structured modular menu-driven execution with rigorous input validation and error handling.
+### 2. **Coal Mining Safety Chatbot — SIH 2023**
+- **Technologies:** Dialogflow, Flask, Google Cloud APIs
+- Created a chatbot concept for mining-safety guidance and safety-related queries; shortlisted at Smart India Hackathon 2023.
+
+### 3. **Fruit Disease Detection**
+- **Technologies:** AI / ML
+- Worked on an image-based project concept to identify fruit diseases using AI/ML methods.
 
 ---
 
-## 🎓 Education & ♟️ Leadership
+## 🎓 Education
 
-- **B.Tech. in Computer Science and Engineering** — *Sagi Ramakrishnam Raju Engineering College (SRKREC), Bhimavaram* (Oct 2020 – May 2026) | **GPA: 7.5 / 10**
-- **Senior Body Member (SBM)** — *Association of Computer Engineers (ACE), SRKREC* (Aug 2025 – June 2026)
-  - Co-organized 4+ technical events and workshops attended by 200+ students.
-  - Coordinated logistics and speaker activities with a 24-member team.
-  - Led the organizing committee for the national-level hackathon **"Pajwalen"** featuring 50+ competing teams.
+- **MBA, Marketing Management (Online) — Pursuing** — *Andhra University* (2026–Present)
+- **B.Tech, Artificial Intelligence & Machine Learning** — *SRKR Engineering College* | **CGPA: 8.2** (2026)
+- **Diploma, Computer Science Engineering** — *Government Polytechnic College, Srikakulam* | **84%** (2023)
+
+---
+
+## ♟️ Leadership & Event Experience
+
+- **TEDxSRKR Engineering College — Event Organizer:** Supported planning, coordination and execution of the event held on March 26.
+- **Vice Chair — Event Organizing Club, SRKR:** Supported event planning, volunteer coordination and on-ground execution.
+- **Coordinator & Treasurer — Prajwalan 2K25:** Supported national-level hackathon coordination and financial management; coordinated participation of 200+ students.
+- **Senior Body Member — Association of Computer Engineers (ACE):** Contributed to student technical activities and event coordination.
 
 ---
 
@@ -68,9 +69,6 @@ To obtain a challenging position as a **Full Stack Developer** where I can apply
 
 ### Local Setup
 ```bash
-# Clone the repository
-git clone https://github.com/Abishaykarlapudi/abishay-karlapudi-portfolio.git
-
 # Install dependencies
 npm install --prefix client
 npm install --prefix server
