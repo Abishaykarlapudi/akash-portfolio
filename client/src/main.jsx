@@ -346,7 +346,7 @@ function App() {
                 </p>
                 <div className="about-grid">
                   <div>
-                    <b>8.2</b>
+                    <b>8.4</b>
                     <span>B.Tech CGPA (SRKR AIML)</span>
                   </div>
                   <div>
@@ -600,7 +600,7 @@ function App() {
                     <p className="degree-title">B.Tech, Artificial Intelligence & Machine Learning</p>
                     <div className="education-metrics">
                       <div className="metric-badge">
-                        <strong>CGPA:</strong> 8.2
+                        <strong>CGPA:</strong> 8.4
                       </div>
                       <div className="metric-badge">
                         <strong>Specialization:</strong> AI & ML

@@ -51,7 +51,7 @@ AIML graduate with hands-on project experience in Python, Flask, chatbot develop
 ## 🎓 Education
 
 - **MBA, Marketing Management (Online) — Pursuing** — *Andhra University* (2026–Present)
-- **B.Tech, Artificial Intelligence & Machine Learning** — *SRKR Engineering College* | **CGPA: 8.2** (2026)
+- **B.Tech, Artificial Intelligence & Machine Learning** — *SRKR Engineering College* | **CGPA: 8.4** (2026)
 - **Diploma, Computer Science Engineering** — *Government Polytechnic College, Srikakulam* | **84%** (2023)
 
 ---
