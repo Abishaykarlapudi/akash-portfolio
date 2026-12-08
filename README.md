@@ -24,6 +24,9 @@ AIML graduate with hands-on project experience in Python, Flask, chatbot develop
 
 ## 💼 Internship Experience
 
+### **AI Intern — Kodewar Technologies** *(Present)*
+- Working as an AI Intern, contributing to artificial intelligence and machine learning workflows.
+
 ### **Python Full Stack Intern — HMI Engineering Solutions** *(6 months · Visakhapatnam)*
 - Worked on Python/Flask web features, API integration, interface updates and debugging.
 

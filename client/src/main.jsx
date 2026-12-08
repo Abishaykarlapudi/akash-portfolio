@@ -299,7 +299,7 @@ function App() {
                 <span className="feature-icon" aria-hidden="true">💼</span>
                 <div>
                   <b>Experience</b>
-                  <small>Python Full Stack &<br />Web Design Internships</small>
+                  <small>AI Intern @ Kodewar &<br />Python Full Stack Intern</small>
                 </div>
               </a>
               <a href="#projects">
@@ -375,6 +375,26 @@ function App() {
                 <p className="eyebrow">02 / EXPERIENCE</p>
                 <h2>Internship experience</h2>
                 <div className="experience-container">
+                  <article className="experience-card featured">
+                    <div className="project-top">
+                      <span className="badge-highlight">CURRENT INTERNSHIP</span>
+                      <span>PRESENT</span>
+                    </div>
+                    <div className="exp-header">
+                      <h3>AI Intern</h3>
+                      <h4 className="company-title">Kodewar Technologies</h4>
+                    </div>
+                    <ul className="exp-points">
+                      <li>Currently working as an AI Intern, contributing to artificial intelligence and machine learning workflows.</li>
+                    </ul>
+                    <div className="tags">
+                      <span>AI / ML</span>
+                      <span>Python</span>
+                      <span>LLMs</span>
+                      <span>Applied AI</span>
+                    </div>
+                  </article>
+
                   <article className="experience-card featured">
                     <div className="project-top">
                       <span className="badge-highlight">INTERNSHIP</span>

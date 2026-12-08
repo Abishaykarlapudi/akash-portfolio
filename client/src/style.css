@@ -443,7 +443,7 @@ a {
 .experience-container {
   margin-top: 40px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
@@ -785,6 +785,7 @@ footer {
     margin: 0 auto;
     opacity: 1;
   }
+  .experience-container,
   .projects,
   .education-container {
     grid-template-columns: 1fr;
